@@ -14,14 +14,14 @@ Currently, I'm focused on improving my frontend development skills and building 
 
 ### 👨‍💻 About Me
 
-- 🧪 I'm a Chemistry teacher with a passion for technology.
-- 🌱 Currently focusing on **Frontend Development**.
-- 💻 Building web applications using HTML, CSS, and JavaScript.
-- 📱 Interested in responsive design and Progressive Web Apps.
-- 🐍 Also exploring Python and API integrations.
-- 🚀 Building personal projects to develop my programming skills.
-- 🎯 Looking for my first professional opportunity as a developer.
-- 🌎 Open to remote opportunities.
+-  I'm a Chemistry teacher with a passion for technology.
+-  Currently focusing on **Frontend Development**.
+-  Building web applications using HTML, CSS, and JavaScript.
+-  Interested in responsive design and Progressive Web Apps.
+-  Also exploring Python and API integrations.
+-  Building personal projects to develop my programming skills.
+-  Looking for my first professional opportunity as a developer.
+-  Open to remote opportunities.
 
 ---
 
@@ -44,7 +44,7 @@ Currently, I'm focused on improving my frontend development skills and building 
 
 ### 🚀 Featured Projects
 
-#### 🤖 [terapIA](https://github.com/profvictor/terapIA)
+####  [terapIA](https://github.com/profvictor/terapIA)
 **Google & Alura 2025 Award Winner**
 
 An AI-powered web application exploring the integration of artificial intelligence into interactive user experiences.
@@ -55,7 +55,7 @@ An AI-powered web application exploring the integration of artificial intelligen
 
 ---
 
-#### 📊 [Média Fácil](https://github.com/profvictor/MediaFacil)
+####  [Média Fácil](https://github.com/profvictor/MediaFacil)
 
 A web application designed to simplify school grade calculations, featuring a responsive interface and PWA capabilities.
 
@@ -67,7 +67,7 @@ A web application designed to simplify school grade calculations, featuring a re
 
 ---
 
-#### 💱 [Calculadora Wise](https://github.com/profvictor/CalculadoraWise)
+####  [Calculadora Wise](https://github.com/profvictor/CalculadoraWise)
 
 A currency conversion tool designed to help users estimate international purchase costs.
 
@@ -78,7 +78,7 @@ A currency conversion tool designed to help users estimate international purchas
 
 ---
 
-#### 🧶 [Contador de Pontos](https://github.com/profvictor/ContadorDePontos)
+####  [Contador de Pontos](https://github.com/profvictor/ContadorDePontos)
 
 A simple and practical web application designed to help users keep track of crochet stitches.
 
@@ -89,7 +89,7 @@ A simple and practical web application designed to help users keep track of croc
 
 ---
 
-#### ⏱️ [Pomodoro](https://github.com/profvictor/pomodoro)
+####  [Pomodoro](https://github.com/profvictor/pomodoro)
 
 A productivity application based on the Pomodoro technique, helping users manage study and work sessions.
 
